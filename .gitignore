@@ -1,0 +1,31 @@
+# Python virtual environments
+.venv/
+venv/
+
+# Python caches and build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environment files / secrets
+.env
+.env.*
+.env_*
+!.env_*.example
+
+# Local Podman data and volumes
+data/
+volumes/
+podman-data/
+mysql-data/
+
+# Editor / OS files
+.vscode/
+.idea/
+.DS_Store
